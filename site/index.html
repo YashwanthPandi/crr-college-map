@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Download the CRR College Map</title>
-<meta name="description" content="A free 3D campus map of Sir C.R. Reddy College of Engineering, Eluru. Download the Windows app, or open it in your browser.">
-<meta property="og:title" content="CRR College Map"><meta property="og:description" content="Free 3D campus map of Sir C.R. Reddy College of Engineering, Eluru, for Windows or your browser.">
+<title>Campus map software for your college</title>
+<meta name="description" content="Free Windows software for college offices. Draw your campus in 3D, keep every room number in order, and make maps for events.">
+<meta property="og:title" content="Campus map software for your college"><meta property="og:description" content="Draw your campus in 3D, find any room by number, and make maps for events. Free, and works without internet.">
 <meta property="og:type" content="website"><meta property="og:url" content="https://crrmap.yashwanth.co.in/"><meta property="og:image" content="https://crrmap.yashwanth.co.in/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&display=swap">
 <style>
@@ -15,35 +15,46 @@ h1,h2,h3{line-height:1.1;margin:0;text-wrap:balance}h1{font-size:clamp(34px,5.4v
 .btn{display:inline-block;background:var(--pin);color:#fff;font-weight:700;font-size:21px;padding:16px 28px;border-radius:12px;text-decoration:none}.btn:hover{background:#951043}
 .btn.b2{background:#fff;color:var(--leaf)}.btn.b2:hover{background:var(--sand)}a:focus-visible,summary:focus-visible{outline:4px solid #ffd92e;outline-offset:3px}
 .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.pic{display:block;width:100%;height:auto}
-ol.st{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}ol.st li{border-top:4px solid var(--pin);padding-top:12px}
+figure .cap{background:var(--deep);color:#fff;font-size:16px;padding:10px max(5vw,18px)}.cap2{font-size:16px}.use{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}.shot{border-radius:12px;box-shadow:0 6px 26px #1f4a2433}ol.st{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}ol.st li{border-top:4px solid var(--pin);padding-top:12px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:30px 48px}.sand{background:var(--sand)}
 details{border-top:2px solid var(--leaf);padding:12px 0}summary{font-weight:700;cursor:pointer;min-height:32px}code{overflow-wrap:anywhere;font-size:15px}
 footer{background:var(--deep);color:#fff;font-size:16px}footer a{color:#fff}
-@media(max-width:760px){ol.st,.two{grid-template-columns:minmax(0,1fr)}.btn{width:100%;text-align:center}}
+@media(max-width:760px){.use>*{order:0!important}ol.st,.two,.use{grid-template-columns:minmax(0,1fr)}.btn{width:100%;text-align:center}}
 </style></head><body>
 <header class="band hero" style="padding-bottom:clamp(22px,3vw,34px)"><div class="in">
-<div><h1>Find your way around CRR College</h1><p>A free 3D map of Sir C.R. Reddy College of Engineering, Vatluru, Eluru. Turn it, zoom in and see every numbered building. The Windows app works without internet.</p></div>
-<p id="other" hidden style="margin:0;font-weight:600">The app needs a Windows computer. Open this page on one to install it.</p>
+<div><h1>Map your college, room by room</h1><p>Free Windows software for the college office. Draw your campus in 3D, keep every building and room number in order, and share a clear map for any event. It works without internet.</p></div>
+<p id="other" hidden style="margin:0;font-weight:600">The software needs a Windows computer. Open this page on one to install it.</p>
 <div class="row" id="download"><a class="btn" id="dl" href="https://github.com/YashwanthPandi/crr-college-map/releases/latest">Download for Windows</a></div>
 <p id="meta" style="margin:0">For 64-bit Windows 10 and 11. About 109 MB.</p>
 </div></header>
-<a href="map.html" aria-label="Open the 3D map in your browser"><img class="pic" src="campus.jpg" width="1800" height="902" alt="Illustrated 3D map of the campus with numbered buildings, playground, roads and trees"></a>
-<section class="band"><div class="in"><h2>Install it in three steps</h2><ol class="st">
+<figure style="margin:0"><img class="pic" src="campus.jpg" width="1800" height="902" alt="Illustrated 3D map of a campus with numbered buildings, playgrounds, roads and trees"><figcaption class="cap">Sir C.R. Reddy College of Engineering, Eluru. This draft map comes with the software, ready to correct and complete.</figcaption></figure>
+<section class="band"><div class="in use">
+<div><h2>Find any room by its number</h2><p>List the rooms in each building with their floor and what they are used for. Type them in, or paste the whole list from Excel.</p><p>Then search for “204” or “exam cell”. The software shows the building and tells you the floor. You can also print the full room list for the front desk.</p></div>
+<img class="pic shot" loading="lazy" src="find-room.jpg" width="1360" height="820" alt="Searching for room 204: the Main Block is highlighted and a message says the room is on floor 2">
+<div><h2>Make a map for every event</h2><p>Mark what each place is for on the day, such as the registration desk, inauguration or food stalls. The poster shows only those places, with the event name and time.</p><p>Save it as a picture to print, email or send on WhatsApp.</p></div>
+<img class="pic shot" loading="lazy" src="event-map.jpg" width="1360" height="898" alt="Event poster for an open day with five numbered places and what happens at each">
+</div><div class="in"><p class="cap2">These two pictures show a made-up college.</p></div></section>
+<section class="band sand"><div class="in"><h2>Set up your campus once</h2><ol class="st">
+<li><h3>Get the buildings</h3><p>Load your area from OpenStreetMap, trace your own site plan, or draw the campus yourself. For CRR, start from the map that is already there.</p></li>
+<li><h3>Name and number</h3><p>Give each building its name, floors and rooms. Add gates, parking, grounds and paths.</p></li>
+<li><h3>Save and share</h3><p>Save the project file and pass it to a colleague, who can open it and carry on. Make a new poster whenever something changes.</p></li></ol></div></section>
+<section class="band"><div class="in"><h2>Install the software</h2><ol class="st">
 <li><h3>Download</h3><p>Press <b>Download for Windows</b>. If your browser says the file isn’t commonly downloaded, choose <b>Keep</b>.</p></li>
 <li><h3>Open the file</h3><p>Open <b>CRR-College-Map-Setup</b> in your Downloads folder. If Windows says it protected your PC, press <b>More info</b>, then <b>Run anyway</b>.</p></li>
-<li><h3>Use the map</h3><p>The app opens by itself and adds an icon to your desktop. You don’t need an administrator password.</p></li></ol></div></section>
+<li><h3>Start mapping</h3><p>It opens by itself and adds an icon to your desktop. Choose <b>Make your own map</b> at the top. You don’t need an administrator password.</p></li></ol></div></section>
 <section class="band sand"><div class="in two">
-<div><h2>Not using Windows?</h2><p>On a phone, tablet, Mac or a locked office computer, use the browser version. There is nothing to install.</p><p class="row"><a class="btn b2" href="map.html">Open the map</a><a class="btn b2" href="make.html">Make your own map</a></p></div>
-<div><h2>Need it on paper?</h2><p>The poster has three A3 pages, with a numbered key to the buildings.</p><p class="row"><a class="btn b2" href="campus-map-poster.pdf">Get the poster (PDF)</a></p></div>
+<div><h2>Not using Windows?</h2><p>The same tools work in a browser on a Mac, or on an office computer that blocks new software.</p><p class="row"><a class="btn b2" href="make.html">Open the map maker</a><a class="btn b2" href="map.html">See the CRR map</a></p></div>
+<div><h2>Print the CRR map</h2><p>The draft poster has three A3 pages, with a numbered key to the buildings.</p><p class="row"><a class="btn b2" href="campus-map-poster.pdf">Get the poster (PDF)</a></p></div>
 </div></section>
 <section class="band"><div class="in"><h2 style="margin-bottom:16px">Questions</h2>
-<details open><summary>Why does Windows show a warning?</summary><p>The app has no paid security certificate, so Windows doesn’t recognise the publisher. Download it only from this page. The code is <a href="https://github.com/YashwanthPandi/crr-college-map">public on GitHub</a>, and your IT team can check it first.</p><p id="sha" hidden>SHA-256 of the current file: <code id="hash"></code></p></details>
-<details><summary>How does it get updates?</summary><p>The app checks GitHub for a new version when it opens and every 6 hours. It downloads the update, then asks before it restarts. Names you typed are kept.</p></details>
-<details><summary>What does it collect?</summary><p>The app doesn’t collect or send the names you type. They stay on your computer. It connects to GitHub only to look for updates.</p></details>
-<details><summary>A building name is wrong or missing</summary><p>Many names still need checking. Type the correct one in the key, press <b>Copy the list</b>, and send it to the person who shared this page with you.</p></details>
-<details><summary>How do I remove the app?</summary><p>Open Windows <b>Settings</b>, then <b>Apps</b>, find <b>CRR College Map</b> and choose <b>Uninstall</b>.</p></details>
+<details open><summary>Why does Windows show a warning?</summary><p>The software has no paid security certificate, so Windows doesn’t recognise the publisher. Download it only from this page. The code is <a href="https://github.com/YashwanthPandi/crr-college-map">public on GitHub</a>, and your IT team can check it first.</p><p id="sha" hidden>SHA-256 of the current file: <code id="hash"></code></p></details>
+<details><summary>How does it get updates?</summary><p>The software checks GitHub for a new version when it opens and every 6 hours. It downloads the update, then asks before it restarts. Your maps are kept.</p></details>
+<details><summary>Where is our information kept?</summary><p>On your own computer. The software doesn’t send your maps, rooms or events anywhere. It connects to GitHub only to look for updates. Save the project file to a shared folder or a USB drive as a backup.</p><p>A map or room list can show places such as exam and server rooms. Check it before you share it outside the college.</p></details>
+<details><summary>Can two people edit the same map?</summary><p>One at a time. Save the project, pass the file on, and the next person opens it with <b>Open project</b>.</p></details>
+<details><summary>What does it cost?</summary><p>Nothing. There are no accounts and no advertisements.</p></details>
+<details><summary>How do I remove it?</summary><p>Open Windows <b>Settings</b>, then <b>Apps</b>, find <b>CRR College Map</b> and choose <b>Uninstall</b>.</p></details>
 </div></section>
-<footer class="band"><div class="in"><p><b>An unofficial project by an alumnus.</b> It isn’t published or approved by the college. Names are a draft, and some roads, buildings and heights are approximate. Don’t use it for safety or construction planning.</p><p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, ODbL.</p></div></footer>
+<footer class="band"><div class="in"><p><b>An unofficial project by an alumnus.</b> It isn’t published or approved by the college. On the CRR map, names are a draft, and some roads, buildings and heights are approximate. Don’t use it for safety or construction planning.</p><p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, ODbL.</p></div></footer>
 <script>
 // Point the button at the newest installer. If GitHub can't be reached, it still opens the release page.
 {const $=i=>document.getElementById(i),ua=navigator.userAgent;

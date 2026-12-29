@@ -1,6 +1,6 @@
 # CRR College Map
 
-A Windows app with a 3D campus map of Sir C.R. Reddy College of Engineering, Vatluru, Eluru, and a tool for making your own campus map. It works offline.
+Free Windows software for college offices. Draw a campus in 3D, keep rooms in order by building and floor, find a room by its number, and make posters for events. It works offline and comes with a draft map of Sir C.R. Reddy College of Engineering, Vatluru, Eluru.
 
 This is an unofficial alumni project. Names are a draft and some parts are approximate.
 
