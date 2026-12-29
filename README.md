@@ -4,7 +4,7 @@ A Windows app with a 3D campus map of Sir C.R. Reddy College of Engineering, Vat
 
 This is an unofficial alumni project. Names are a draft and some parts are approximate.
 
-Download page: https://yashwanthpandi.github.io/crr-college-map/
+Download page: https://crrmap.yashwanth.co.in/
 
 ## Install
 
