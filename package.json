@@ -1,7 +1,7 @@
 {
   "name": "crr-college-map",
   "productName": "CRR College Map",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "3D campus map of Sir C.R. Reddy College of Engineering (unofficial draft)",
   "author": "Alumni project (unofficial)",
