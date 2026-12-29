@@ -14,8 +14,7 @@
   "scripts": {
     "start": "electron .",
     "pack": "electron-builder --win dir --x64 --publish never",
-    "dist": "electron-builder --win nsis --x64 --publish never",
-    "release": "electron-builder --win nsis --x64 --publish always"
+    "dist": "electron-builder --win nsis --x64 --publish never"
   },
   "build": {
     "appId": "in.alumni.crrcollegemap",

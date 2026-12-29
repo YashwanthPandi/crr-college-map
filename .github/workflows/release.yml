@@ -30,6 +30,10 @@ jobs:
           $p = Start-Process -FilePath "dist/win-unpacked/CRR College Map.exe" -ArgumentList "--smoke","--use-angle=swiftshader","--enable-unsafe-swiftshader" -PassThru
           if (-not $p.WaitForExit(180000)) { $p.Kill(); throw "The app did not finish its check" }
           if ($p.ExitCode -ne 0) { throw "The app check failed with code $($p.ExitCode)" }
+      - name: Build the installer
+        run: |
+          npm run dist
+          if ($LASTEXITCODE -ne 0) { throw "The installer was not built" }
       - name: Save the version
         run: |
           $v = "v" + (node -p "require('./package.json').version")
@@ -40,6 +44,12 @@ jobs:
           git tag $v
           git push origin HEAD "refs/tags/$v"
           if ($LASTEXITCODE -ne 0) { throw "Could not save the version" }
+      # One command makes one release that holds all three files. It only becomes public once they are all uploaded.
       - name: Publish the installer
         env: { GH_TOKEN: "${{ github.token }}" }
-        run: npm run release
+        run: |
+          $v = node -p "require('./package.json').version"
+          $exe = "dist/CRR-College-Map-Setup-$v.exe"
+          foreach ($f in $exe, "$exe.blockmap", "dist/latest.yml") { if (-not (Test-Path $f)) { throw "Missing $f" } }
+          gh release create "v$v" $exe "$exe.blockmap" dist/latest.yml --verify-tag --title "CRR College Map $v" --notes "Download CRR-College-Map-Setup-$v.exe and open it. Installed copies update by themselves."
+          if ($LASTEXITCODE -ne 0) { throw "The release was not published" }
