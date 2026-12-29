@@ -23,8 +23,8 @@ footer{background:var(--deep);color:#fff;font-size:16px}footer a{color:#fff}
 </style></head><body>
 <header class="band hero" style="padding-bottom:clamp(22px,3vw,34px)"><div class="in">
 <div><h1>Find your way around CRR College</h1><p>A free 3D map of Sir C.R. Reddy College of Engineering, Vatluru, Eluru. Turn it, zoom in and see every numbered building. The Windows app works without internet.</p></div>
-<p id="other" hidden style="margin:0;font-weight:600">This device can’t run the Windows app. Open the map in your browser instead.</p>
-<div class="row" id="download"><a class="btn" id="dl" href="https://github.com/YashwanthPandi/crr-college-map/releases/latest">Download for Windows</a><a class="btn b2" href="map.html">Open in your browser</a></div>
+<p id="other" hidden style="margin:0;font-weight:600">The app needs a Windows computer. Open this page on one to install it.</p>
+<div class="row" id="download"><a class="btn" id="dl" href="https://github.com/YashwanthPandi/crr-college-map/releases/latest">Download for Windows</a></div>
 <p id="meta" style="margin:0">For 64-bit Windows 10 and 11. About 109 MB.</p>
 </div></header>
 <a href="map.html" aria-label="Open the 3D map in your browser"><img class="pic" src="campus.jpg" width="1800" height="902" alt="Illustrated 3D map of the campus with numbered buildings, playground, roads and trees"></a>
@@ -47,6 +47,6 @@ footer{background:var(--deep);color:#fff;font-size:16px}footer a{color:#fff}
 <script>
 // Point the button at the newest installer. If GitHub can't be reached, it still opens the release page.
 {const $=i=>document.getElementById(i),ua=navigator.userAgent;
-if(!/Windows NT/.test(ua)){$('other').hidden=false;$('dl').classList.add('b2');const m=document.querySelector('.hero .b2[href="map.html"]');m.classList.remove('b2');m.style.order=-1}
+if(!/Windows NT/.test(ua))$('other').hidden=false;
 fetch('https://api.github.com/repos/YashwanthPandi/crr-college-map/releases/latest').then(r=>r.ok?r.json():Promise.reject(r.status)).then(r=>{const a=r.assets.find(a=>/^CRR-College-Map-Setup-[\d.]+\.exe$/.test(a.name));if(!a||!a.browser_download_url.startsWith('https://github.com/YashwanthPandi/crr-college-map/'))return;$('dl').href=a.browser_download_url;$('meta').textContent=`Version ${r.tag_name.replace(/^v/,'')}, ${Math.round(a.size/1048576)} MB. For 64-bit Windows 10 and 11.`;const h=/^sha256:([0-9a-f]{64})$/.exec(a.digest||'');if(h){$('hash').textContent=h[1];$('sha').hidden=false}}).catch(()=>{})}
 </script></body></html>
