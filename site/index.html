@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Download the CRR College Map</title>
+<meta name="description" content="A free 3D campus map of Sir C.R. Reddy College of Engineering, Eluru. Download the Windows app, or open it in your browser.">
+<meta property="og:title" content="CRR College Map"><meta property="og:description" content="Free 3D campus map of Sir C.R. Reddy College of Engineering, Eluru, for Windows or your browser.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://yashwanthpandi.github.io/crr-college-map/"><meta property="og:image" content="https://yashwanthpandi.github.io/crr-college-map/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&display=swap">
+<style>
+:root{--leaf:#2f6b34;--deep:#1f4a24;--pin:#b3154f;--sand:#f3c993;--ink:#1d2a22}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;color-scheme:light;background:#fff;color:var(--ink);font:18px/1.5 Mukta,"Noto Sans Telugu","Nirmala UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0;text-wrap:balance}h1{font-size:clamp(34px,5.4vw,56px)}h2{font-size:clamp(26px,3.4vw,36px)}h3{font-size:21px}p{margin:.5em 0;max-width:62ch}
+.band{padding:clamp(28px,5vw,60px) max(5vw,18px)}.in{max-width:1160px;margin:auto}
+.hero{background:var(--leaf);color:#fff}.hero .in{display:grid;gap:22px}
+.btn{display:inline-block;background:var(--pin);color:#fff;font-weight:700;font-size:21px;padding:16px 28px;border-radius:12px;text-decoration:none}.btn:hover{background:#951043}
+.btn.b2{background:#fff;color:var(--leaf)}.btn.b2:hover{background:var(--sand)}a:focus-visible,summary:focus-visible{outline:4px solid #ffd92e;outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.pic{display:block;width:100%;height:auto}
+ol.st{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}ol.st li{border-top:4px solid var(--pin);padding-top:12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:30px 48px}.sand{background:var(--sand)}
+details{border-top:2px solid var(--leaf);padding:12px 0}summary{font-weight:700;cursor:pointer;min-height:32px}code{overflow-wrap:anywhere;font-size:15px}
+footer{background:var(--deep);color:#fff;font-size:16px}footer a{color:#fff}
+@media(max-width:760px){ol.st,.two{grid-template-columns:minmax(0,1fr)}.btn{width:100%;text-align:center}}
+</style></head><body>
+<header class="band hero" style="padding-bottom:clamp(22px,3vw,34px)"><div class="in">
+<div><h1>Find your way around CRR College</h1><p>A free 3D map of Sir C.R. Reddy College of Engineering, Vatluru, Eluru. Turn it, zoom in and see every numbered building. The Windows app works without internet.</p></div>
+<p id="other" hidden style="margin:0;font-weight:600">This device can’t run the Windows app. Open the map in your browser instead.</p>
+<div class="row"><a class="btn" id="dl" href="https://github.com/YashwanthPandi/crr-college-map/releases/latest">Download for Windows</a><a class="btn b2" href="map.html">Open in your browser</a></div>
+<p id="meta" style="margin:0">For 64-bit Windows 10 and 11. About 109 MB.</p>
+</div></header>
+<a href="map.html" aria-label="Open the 3D map in your browser"><img class="pic" src="campus.jpg" width="1800" height="902" alt="Illustrated 3D map of the campus with numbered buildings, playground, roads and trees"></a>
+<section class="band"><div class="in"><h2>Install it in three steps</h2><ol class="st">
+<li><h3>Download</h3><p>Press <b>Download for Windows</b>. If your browser says the file isn’t commonly downloaded, choose <b>Keep</b>.</p></li>
+<li><h3>Open the file</h3><p>Open <b>CRR-College-Map-Setup</b> in your Downloads folder. If Windows says it protected your PC, press <b>More info</b>, then <b>Run anyway</b>.</p></li>
+<li><h3>Use the map</h3><p>The app opens by itself and adds an icon to your desktop. You don’t need an administrator password.</p></li></ol></div></section>
+<section class="band sand"><div class="in two">
+<div><h2>Not using Windows?</h2><p>On a phone, tablet, Mac or a locked office computer, use the browser version. There is nothing to install.</p><p class="row"><a class="btn b2" href="map.html">Open the map</a><a class="btn b2" href="make.html">Make your own map</a></p></div>
+<div><h2>Need it on paper?</h2><p>The poster has three A3 pages, with a numbered key to the buildings.</p><p class="row"><a class="btn b2" href="campus-map-poster.pdf">Get the poster (PDF)</a></p></div>
+</div></section>
+<section class="band"><div class="in"><h2 style="margin-bottom:16px">Questions</h2>
+<details open><summary>Why does Windows show a warning?</summary><p>The app has no paid security certificate, so Windows doesn’t recognise the publisher. Download it only from this page. The code is <a href="https://github.com/YashwanthPandi/crr-college-map">public on GitHub</a>, and your IT team can check it first.</p><p id="sha" hidden>SHA-256 of the current file: <code id="hash"></code></p></details>
+<details><summary>How does it get updates?</summary><p>The app checks GitHub for a new version when it opens and every 6 hours. It downloads the update, then asks before it restarts. Names you typed are kept.</p></details>
+<details><summary>What does it collect?</summary><p>The app doesn’t collect or send the names you type. They stay on your computer. It connects to GitHub only to look for updates.</p></details>
+<details><summary>A building name is wrong or missing</summary><p>Many names still need checking. Type the correct one in the key, press <b>Copy the list</b>, and send it to the person who shared this page with you.</p></details>
+<details><summary>How do I remove the app?</summary><p>Open Windows <b>Settings</b>, then <b>Apps</b>, find <b>CRR College Map</b> and choose <b>Uninstall</b>.</p></details>
+</div></section>
+<footer class="band"><div class="in"><p><b>An unofficial project by an alumnus.</b> It isn’t published or approved by the college. Names are a draft, and some roads, buildings and heights are approximate. Don’t use it for safety or construction planning.</p><p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, ODbL.</p></div></footer>
+<script>
+// Point the button at the newest installer. If GitHub can't be reached, it still opens the release page.
+{const $=i=>document.getElementById(i),ua=navigator.userAgent;
+if(!/Windows NT/.test(ua)){$('other').hidden=false;$('dl').classList.add('b2');const m=document.querySelector('.hero .b2[href="map.html"]');m.classList.remove('b2');m.style.order=-1}
+fetch('https://api.github.com/repos/YashwanthPandi/crr-college-map/releases/latest').then(r=>r.ok?r.json():Promise.reject(r.status)).then(r=>{const a=r.assets.find(a=>/^CRR-College-Map-Setup-[\d.]+\.exe$/.test(a.name));if(!a||!a.browser_download_url.startsWith('https://github.com/YashwanthPandi/crr-college-map/'))return;$('dl').href=a.browser_download_url;$('meta').textContent=`Version ${r.tag_name.replace(/^v/,'')}, ${Math.round(a.size/1048576)} MB. For 64-bit Windows 10 and 11.`;const h=/^sha256:([0-9a-f]{64})$/.exec(a.digest||'');if(h){$('hash').textContent=h[1];$('sha').hidden=false}}).catch(()=>{})}
+</script></body></html>

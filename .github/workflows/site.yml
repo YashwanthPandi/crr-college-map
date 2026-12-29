@@ -1,0 +1,23 @@
+name: Publish the download page
+on:
+  push:
+    branches: [main]
+    paths: ["site/**", "app/map.html", "app/make.html", ".github/workflows/site.yml"]
+  workflow_dispatch:
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: pages
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.d.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v5
+      - name: Add the browser version of both maps
+        run: |
+          cp app/map.html app/make.html site/
+          sed -i 's/Changes are saved in this app/Changes are saved in this browser/g' site/map.html
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with: { path: site }
+      - id: d
+        uses: actions/deploy-pages@v4

@@ -4,6 +4,8 @@ A Windows app with a 3D campus map of Sir C.R. Reddy College of Engineering, Vat
 
 This is an unofficial alumni project. Names are a draft and some parts are approximate.
 
+Download page: https://yashwanthpandi.github.io/crr-college-map/
+
 ## Install
 
 Download `CRR-College-Map-Setup-….exe` from the [latest release](https://github.com/YashwanthPandi/crr-college-map/releases/latest) and open it. Windows may warn that the publisher is unknown, because the app isn't code signed.
@@ -15,6 +17,7 @@ The app looks for a new version here when it starts and every 6 hours. It downlo
 1. Change the files in `app/` and commit them to `main`.
    - `map.html`: the college map
    - `make.html`: the map maker
+   - `site/` holds the download page, which updates by itself after a commit
 2. Open **Actions**, choose **Release an update**, then **Run workflow**.
 3. Pick `patch` for a small change and run it.
 
