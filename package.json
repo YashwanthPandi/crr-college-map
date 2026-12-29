@@ -1,0 +1,67 @@
+{
+  "name": "crr-college-map",
+  "productName": "CRR College Map",
+  "version": "1.0.0",
+  "private": true,
+  "description": "3D campus map of Sir C.R. Reddy College of Engineering (unofficial draft)",
+  "author": "Alumni project (unofficial)",
+  "license": "UNLICENSED",
+  "main": "app/main.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YashwanthPandi/crr-college-map.git"
+  },
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-builder --win dir --x64 --publish never",
+    "dist": "electron-builder --win nsis --x64 --publish never",
+    "release": "electron-builder --win nsis --x64 --publish always"
+  },
+  "build": {
+    "appId": "in.alumni.crrcollegemap",
+    "copyright": "Unofficial alumni project. Map data (c) OpenStreetMap contributors (ODbL)",
+    "files": [
+      "app/**/*",
+      "package.json"
+    ],
+    "electronLanguages": [
+      "en-US",
+      "en-GB",
+      "te",
+      "hi"
+    ],
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico",
+      "artifactName": "CRR-College-Map-Setup-${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": "always",
+      "deleteAppDataOnUninstall": false
+    },
+    "publish": {
+      "provider": "github",
+      "owner": "YashwanthPandi",
+      "repo": "crr-college-map",
+      "releaseType": "release"
+    }
+  },
+  "dependencies": {
+    "electron-updater": "6.8.11"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0"
+  },
+  "overrides": {
+    "electron-updater": {
+      "semver": "7.8.6"
+    }
+  }
+}

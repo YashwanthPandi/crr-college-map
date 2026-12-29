@@ -1,0 +1,45 @@
+name: Release an update
+on:
+  workflow_dispatch:
+    inputs:
+      size:
+        description: "Kind of update: patch = small fix, minor = new feature, major = big change"
+        type: choice
+        options: [patch, minor, major]
+        default: patch
+permissions:
+  contents: write
+concurrency: release
+jobs:
+  release:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    defaults: { run: { shell: pwsh } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Raise the version number
+        env: { SIZE: "${{ inputs.size }}" }
+        run: npm version $env:SIZE --no-git-tag-version
+      - name: Build the app
+        run: npm run pack
+      - name: Open it on Windows and check that both maps draw
+        run: |
+          $p = Start-Process -FilePath "dist/win-unpacked/CRR College Map.exe" -ArgumentList "--smoke","--use-angle=swiftshader","--enable-unsafe-swiftshader" -PassThru
+          if (-not $p.WaitForExit(180000)) { $p.Kill(); throw "The app did not finish its check" }
+          if ($p.ExitCode -ne 0) { throw "The app check failed with code $($p.ExitCode)" }
+      - name: Save the version
+        run: |
+          $v = "v" + (node -p "require('./package.json').version")
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add package.json package-lock.json
+          git commit -m "Release $v"
+          git tag $v
+          git push origin HEAD "refs/tags/$v"
+          if ($LASTEXITCODE -ne 0) { throw "Could not save the version" }
+      - name: Publish the installer
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: npm run release
