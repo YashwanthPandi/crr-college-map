@@ -17,7 +17,7 @@ The app looks for a new version here when it starts and every 6 hours. It downlo
 1. Change the files in `app/` and commit them to `main`.
    - `map.html`: the college map
    - `make.html`: the map maker
-   - `site/` holds the download page, which updates by itself after a commit
+   - `site/` holds the download page. `tools/build_site.py` adds the menu to the website copies of the maps. Both go online by themselves after a commit
 2. Open **Actions**, choose **Release an update**, then **Run workflow**.
 3. Pick `patch` for a small change and run it.
 
